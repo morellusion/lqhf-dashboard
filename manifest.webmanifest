@@ -4,7 +4,7 @@
  "lang": "fr",
  "description": "Classements, calendrier, résultats, statistiques et prédictions de la saison LQHF. Site non officiel.",
  "start_url": "./",
- "scope": "./",
+ "scope": "/",
  "display": "standalone",
  "background_color": "#201943",
  "theme_color": "#201943",
