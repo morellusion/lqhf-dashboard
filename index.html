@@ -918,7 +918,7 @@ function prep(d){
   }
   return d;
 }
-const durG=g=>durS(g.s,g.e),durI=g=>{const x=durG(g);return x?` · ${LANG==='fr'?'durée':'length'} ${x}`:''};
+const durG=g=>durS(g.s,g.e),durI=g=>{const x=durG(g);return x?` · ${x}`:''};
 /* a game's planned length in the schedule (its end minus its start), always in minutes ("90 min", never "1 h 30",
    which reads like a time of day) */
 const durS=(a,b)=>{const m=Math.round((Date.parse(b)-Date.parse(a))/6e4);return m>0&&m<=300?`${m} min`:''};
@@ -1915,7 +1915,7 @@ hsTip();
    past every cache) says which build is online; if it is not this one, the page reloads at a new URL (?b=<build>,
    which no cache holds) and keeps its route (the #hash) and language. A build already tried once in this tab is not
    retried, so a cache that still serves the old page cannot cause a reload loop. */
-const BUILD='91401e86e0ce';
+const BUILD='09c9a60bf420';
 let lastCheck=0;
 async function checkBuild(){
   if(Date.now()-lastCheck<30000)return;
